@@ -1,72 +1,16 @@
 {
   "schema": "activity-heatmap.v1",
-  "generated_at": "2026-12-04T13:15:40.967929+00:00",
-  "window_start": "2025-11-23",
-  "window_end": "2026-12-04",
+  "generated_at": "2026-12-05T13:15:39.987360+00:00",
+  "window_start": "2025-11-30",
+  "window_end": "2026-12-05",
   "weeks": 53,
   "stats": {
-    "active_days_365": 66,
-    "total_hours_365": 88.7,
+    "active_days_365": 65,
+    "total_hours_365": 86.8,
     "current_streak_days": 0,
-    "active_days_window": 69
+    "active_days_window": 66
   },
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 1,
-      "minutes": 46.3,
-      "calories": 219,
-      "dominant_type": "walking",
-      "level": 2
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0,
-      "minutes": 0,
-      "calories": 0,
-      "dominant_type": null,
-      "level": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0,
-      "minutes": 0,
-      "calories": 0,
-      "dominant_type": null,
-      "level": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 1,
-      "minutes": 20.8,
-      "calories": 132,
-      "dominant_type": "strength_training",
-      "level": 1
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0,
-      "minutes": 0,
-      "calories": 0,
-      "dominant_type": null,
-      "level": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 1,
-      "minutes": 28.7,
-      "calories": 202,
-      "dominant_type": "strength_training",
-      "level": 1
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "minutes": 0,
-      "calories": 0,
-      "dominant_type": null,
-      "level": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0,
@@ -3021,6 +2965,14 @@
     },
     {
       "date": "2026-12-04",
+      "count": 0,
+      "minutes": 0,
+      "calories": 0,
+      "dominant_type": null,
+      "level": 0
+    },
+    {
+      "date": "2026-12-05",
       "count": 0,
       "minutes": 0,
       "calories": 0,
