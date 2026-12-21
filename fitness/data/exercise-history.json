@@ -1,6 +1,6 @@
 {
   "schema": "exercise-history.v1",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "exercises": {
     "ALTERNATING_DUMBBELL_BICEPS_CURL": [
       {
@@ -522,6 +522,17 @@
         "est_1rm_lb": 60.1,
         "volume_lb": 1302.0,
         "sets": 3
+      }
+    ],
+    "DUMBBELL_FLYE": [
+      {
+        "date": "2026-12-20",
+        "activity_id": "25455892605",
+        "top_weight_lb": 50.0,
+        "top_reps": 11,
+        "est_1rm_lb": 68.3,
+        "volume_lb": 550.0,
+        "sets": 1
       }
     ],
     "DUMBBELL_FRONT_RAISE": [
@@ -1354,6 +1365,15 @@
         "est_1rm_lb": 150.3,
         "volume_lb": 1210.0,
         "sets": 1
+      },
+      {
+        "date": "2026-12-20",
+        "activity_id": "25455892605",
+        "top_weight_lb": 90.0,
+        "top_reps": 12,
+        "est_1rm_lb": 126.0,
+        "volume_lb": 3060.0,
+        "sets": 3
       }
     ],
     "STANDING_ALTERNATING_DUMBBELL_CURLS": [
@@ -1641,6 +1661,15 @@
         "est_1rm_lb": 68.3,
         "volume_lb": 1550.0,
         "sets": 3
+      },
+      {
+        "date": "2026-12-20",
+        "activity_id": "25455892605",
+        "top_weight_lb": 115.1,
+        "top_reps": 10,
+        "est_1rm_lb": 153.5,
+        "volume_lb": 4582.6,
+        "sets": 6
       }
     ],
     "WIDE_GRIP_LAT_PULLDOWN": [
