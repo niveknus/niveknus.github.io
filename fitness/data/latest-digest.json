@@ -1,17 +1,17 @@
 {
   "digest_version": 4,
   "source_export_version": 2,
-  "source_fetched_at_local": "2026-12-25T13:15:52",
+  "source_fetched_at_local": "2026-12-26T13:15:54",
   "calendar": {
-    "snapshot_end": "2026-12-25",
-    "window_start": "2026-12-19",
-    "window_end": "2026-12-25",
+    "snapshot_end": "2026-12-26",
+    "window_start": "2026-12-20",
+    "window_end": "2026-12-26",
     "iso_week_current_monday": "2026-12-21",
     "iso_week_previous_monday": "2026-12-14"
   },
   "last_night": {
     "sleep": {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "sleep_time_seconds": null,
       "sleep_time_hours": 0.0,
       "deep_sleep_minutes": 0.0,
@@ -24,7 +24,7 @@
       "avg_sleep_stress": null
     },
     "hrv": {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "last_night_avg": null,
       "last_night_5_min_high": null,
       "weekly_avg": null,
@@ -34,97 +34,80 @@
       "baseline_balanced_upper": null
     },
     "cardio": {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "resting_heart_rate": 69,
       "resting_hr_7d_avg": 65,
-      "max_heart_rate": 110,
-      "max_avg_heart_rate": 105,
-      "min_heart_rate": 71,
-      "avg_respiration": 16.0
+      "max_heart_rate": 100,
+      "max_avg_heart_rate": 99,
+      "min_heart_rate": 68,
+      "avg_respiration": 17.0
     },
     "body_battery": {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "at_wake_time": null,
-      "charged": 8,
-      "drained": 1,
+      "charged": 16,
+      "drained": 0,
       "during_sleep": null,
-      "highest_value": 13,
+      "highest_value": 21,
       "lowest_value": 5,
-      "most_recent_value": 13
+      "most_recent_value": 21
     },
     "training_readiness": {
-      "date": "2026-12-25",
-      "score": null,
-      "level": null,
-      "feedback_long": null,
-      "feedback_short": null,
-      "sleep_score_factor_percent": null,
-      "recovery_time_hours": null,
-      "hrv_factor_percent": null,
-      "stress_history_factor_percent": null,
-      "acwr_factor_percent": null,
-      "acute_load": null
+      "date": "2026-12-26",
+      "score": 69,
+      "level": "MODERATE",
+      "feedback_long": "MOD_RT_LOW_SS_UNKNOWN",
+      "feedback_short": "GOOD_SLEEP_HISTORY",
+      "sleep_score_factor_percent": 0,
+      "recovery_time_hours": 0,
+      "hrv_factor_percent": 94,
+      "stress_history_factor_percent": 40,
+      "acwr_factor_percent": 100,
+      "acute_load": 2
     },
     "training_status": {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "vo2_max": null,
       "training_status": null,
       "load_balance_feedback": null
     },
     "energy": {
-      "date": "2026-12-25",
-      "total_calories_burned": 317.0,
+      "date": "2026-12-26",
+      "total_calories_burned": 300.0,
       "bmr_calories": 295.0,
-      "active_calories": 22.0,
-      "wellness_calories": 317.0
+      "active_calories": 5.0,
+      "wellness_calories": 300.0
     },
     "stress": {
-      "date": "2026-12-25",
-      "average_level": 46,
-      "max_level": 92,
+      "date": "2026-12-26",
+      "average_level": 28,
+      "max_level": 82,
       "qualifier": "UNKNOWN",
-      "rest_pct": 2.11,
-      "low_pct": 68.95,
-      "medium_pct": 11.58,
-      "high_pct": 8.95
+      "rest_pct": 58.95,
+      "low_pct": 33.68,
+      "medium_pct": 5.26,
+      "high_pct": 1.05
     },
     "intensity_minutes": {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "moderate_minutes": 0,
       "vigorous_minutes": 0,
       "weekly_goal": 150
     },
     "activity": {
-      "date": "2026-12-25",
-      "total_steps": 170,
+      "date": "2026-12-26",
+      "total_steps": 24,
       "step_goal": 5000,
       "highly_active_minutes": 0.0,
-      "active_minutes": 7.0,
-      "sedentary_minutes": 183.0,
+      "active_minutes": 2.0,
+      "sedentary_minutes": 188.0,
       "floors_climbed": 0.0,
       "floors_goal": 10,
-      "total_distance_meters": 137
+      "total_distance_meters": 19
     }
   },
   "rolling_7d": {
     "daily_signals": [
-      {
-        "date": "2026-12-19",
-        "sleep_hours": 7.1,
-        "sleep_score": 72,
-        "hrv_last_night_avg": 39,
-        "hrv_status": "BALANCED",
-        "resting_heart_rate": 66,
-        "total_calories_burned": 2689.0,
-        "bmr_calories": 2242.0,
-        "active_calories": 447.0,
-        "steps": 5916,
-        "stress_avg": 44,
-        "stress_qualifier": "STRESSFUL",
-        "moderate_intensity_minutes": 0,
-        "vigorous_intensity_minutes": 1,
-        "floors_climbed": 3.64764
-      },
       {
         "date": "2026-12-20",
         "sleep_hours": 9.8,
@@ -212,16 +195,33 @@
       },
       {
         "date": "2026-12-25",
+        "sleep_hours": 6.97,
+        "sleep_score": 49,
+        "hrv_last_night_avg": 29,
+        "hrv_status": "BALANCED",
+        "resting_heart_rate": 67,
+        "total_calories_burned": 2490.0,
+        "bmr_calories": 2242.0,
+        "active_calories": 248.0,
+        "steps": 3444,
+        "stress_avg": 43,
+        "stress_qualifier": "VERY_STRESSFUL",
+        "moderate_intensity_minutes": 0,
+        "vigorous_intensity_minutes": 0,
+        "floors_climbed": 0.0
+      },
+      {
+        "date": "2026-12-26",
         "sleep_hours": 0.0,
         "sleep_score": null,
         "hrv_last_night_avg": null,
         "hrv_status": null,
         "resting_heart_rate": 69,
-        "total_calories_burned": 317.0,
+        "total_calories_burned": 300.0,
         "bmr_calories": 295.0,
-        "active_calories": 22.0,
-        "steps": 170,
-        "stress_avg": 46,
+        "active_calories": 5.0,
+        "steps": 24,
+        "stress_avg": 28,
         "stress_qualifier": "UNKNOWN",
         "moderate_intensity_minutes": 0,
         "vigorous_intensity_minutes": 0,
@@ -229,20 +229,20 @@
       }
     ],
     "baselines": {
-      "sleep_hours_7d_avg": 7.85,
-      "sleep_score_7d_avg": 76.17,
-      "hrv_7d_avg": 41.33,
-      "rhr_7d_avg": 65.14,
-      "steps_7d_avg": 5031.5,
-      "total_calories_7d_avg": 2620.67,
-      "active_calories_7d_avg": 378.67,
-      "stress_7d_avg": 42.83
+      "sleep_hours_7d_avg": 7.83,
+      "sleep_score_7d_avg": 72.33,
+      "hrv_7d_avg": 39.67,
+      "rhr_7d_avg": 65.29,
+      "steps_7d_avg": 4619.5,
+      "total_calories_7d_avg": 2587.5,
+      "active_calories_7d_avg": 345.5,
+      "stress_7d_avg": 42.67
     }
   },
   "training_load": {
     "this_iso_week": {
       "window_start": "2026-12-21",
-      "window_end": "2026-12-25",
+      "window_end": "2026-12-26",
       "activity_count": 0,
       "sum_activity_training_load": 0.0,
       "ok": true
@@ -255,17 +255,17 @@
       "ok": true
     },
     "acwr": {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "acwr_ratio": 0.0,
       "acwr_percent": 0,
       "acwr_status": "LOW",
-      "acute_load": 3,
+      "acute_load": 2,
       "chronic_load": 100,
       "chronic_load_min": 80.0,
       "chronic_load_max": 150.0
     },
     "training_status": {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "training_status_numeric": 5,
       "training_status_label": "RECOVERY",
       "training_status_phrase": "RECOVERY_1"
@@ -414,7 +414,7 @@
     }
   ],
   "exercise_trends": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "window_days": 28,
     "lifts_tracked": 25,
     "recent_prs": [],
@@ -431,7 +431,7 @@
     ]
   },
   "running_trends": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "window_days": 28,
     "runs_4w": 0,
     "avg_pace_4w_min_km": null,
