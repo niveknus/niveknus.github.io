@@ -1,6 +1,6 @@
 {
   "schema": "cut-confidence.v1",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "entries": [
     {
       "date": "2026-07-08",
@@ -3178,6 +3178,24 @@
       "components": {
         "adherence": 8.0,
         "recovery": 52.1,
+        "weight_trajectory": null,
+        "deficit": null
+      },
+      "weights": {
+        "adherence": 0.583,
+        "recovery": 0.417,
+        "weight_trajectory": 0.0,
+        "deficit": 0.0
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "score": 27,
+      "band": "reassess",
+      "trend": "flat",
+      "components": {
+        "adherence": 8.0,
+        "recovery": 53.3,
         "weight_trajectory": null,
         "deficit": null
       },
