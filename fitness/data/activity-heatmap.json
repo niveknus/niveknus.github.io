@@ -1,72 +1,16 @@
 {
   "schema": "activity-heatmap.v1",
-  "generated_at": "2027-01-01T13:15:55.022975+00:00",
-  "window_start": "2025-12-21",
-  "window_end": "2027-01-01",
+  "generated_at": "2027-01-02T13:15:44.024918+00:00",
+  "window_start": "2025-12-28",
+  "window_end": "2027-01-02",
   "weeks": 53,
   "stats": {
-    "active_days_365": 56,
-    "total_hours_365": 73.9,
+    "active_days_365": 55,
+    "total_hours_365": 72.5,
     "current_streak_days": 0,
-    "active_days_window": 63
+    "active_days_window": 59
   },
   "days": [
-    {
-      "date": "2025-12-21",
-      "count": 4,
-      "minutes": 89.2,
-      "calories": 665,
-      "dominant_type": "indoor_cardio",
-      "level": 3
-    },
-    {
-      "date": "2025-12-22",
-      "count": 1,
-      "minutes": 109.7,
-      "calories": 463,
-      "dominant_type": "walking",
-      "level": 4
-    },
-    {
-      "date": "2025-12-23",
-      "count": 1,
-      "minutes": 21.5,
-      "calories": 112,
-      "dominant_type": "indoor_cardio",
-      "level": 1
-    },
-    {
-      "date": "2025-12-24",
-      "count": 1,
-      "minutes": 20.9,
-      "calories": 98,
-      "dominant_type": "indoor_cardio",
-      "level": 1
-    },
-    {
-      "date": "2025-12-25",
-      "count": 0,
-      "minutes": 0,
-      "calories": 0,
-      "dominant_type": null,
-      "level": 0
-    },
-    {
-      "date": "2025-12-26",
-      "count": 0,
-      "minutes": 0,
-      "calories": 0,
-      "dominant_type": null,
-      "level": 0
-    },
-    {
-      "date": "2025-12-27",
-      "count": 0,
-      "minutes": 0,
-      "calories": 0,
-      "dominant_type": null,
-      "level": 0
-    },
     {
       "date": "2025-12-28",
       "count": 1,
@@ -3021,6 +2965,14 @@
     },
     {
       "date": "2027-01-01",
+      "count": 0,
+      "minutes": 0,
+      "calories": 0,
+      "dominant_type": null,
+      "level": 0
+    },
+    {
+      "date": "2027-01-02",
       "count": 0,
       "minutes": 0,
       "calories": 0,
